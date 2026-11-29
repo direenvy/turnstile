@@ -1,6 +1,6 @@
 {
-"run_at": "2026-11-28T09:46:46+00:00",
-"today": "2026-11-28",
+"run_at": "2026-11-29T09:50:42+00:00",
+"today": "2026-11-29",
 "snapshot": "5f16f08fa85e",
 "status": "warn",
 "counts": {
@@ -55,10 +55,10 @@
 {
 "check": "freshness",
 "severity": "ok",
-"message": "latest day is 2026-10-31, 28 days behind 2026-11-28 (warn above 45)",
+"message": "latest day is 2026-10-31, 29 days behind 2026-11-29 (warn above 45)",
 "details": {
 "latest": "2026-10-31",
-"lag_days": 28
+"lag_days": 29
 }
 },
 {

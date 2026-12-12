@@ -2,482 +2,482 @@
 {
 "mode": "bus_rkl",
 "weekday": 0,
-"trips": 153005
+"trips": 153872
 },
 {
 "mode": "bus_rkl",
 "weekday": 1,
-"trips": 230566
+"trips": 228911
 },
 {
 "mode": "bus_rkl",
 "weekday": 2,
-"trips": 235889
+"trips": 235383
 },
 {
 "mode": "bus_rkl",
 "weekday": 3,
-"trips": 237590
+"trips": 237342
 },
 {
 "mode": "bus_rkl",
 "weekday": 4,
-"trips": 236658
+"trips": 236593
 },
 {
 "mode": "bus_rkl",
 "weekday": 5,
-"trips": 233139
+"trips": 233135
 },
 {
 "mode": "bus_rkl",
 "weekday": 6,
-"trips": 165376
+"trips": 164592
 },
 {
 "mode": "bus_rkn",
 "weekday": 0,
-"trips": 1984
+"trips": 2084
 },
 {
 "mode": "bus_rkn",
 "weekday": 1,
-"trips": 1711
+"trips": 1554
 },
 {
 "mode": "bus_rkn",
 "weekday": 2,
-"trips": 1658
+"trips": 1556
 },
 {
 "mode": "bus_rkn",
 "weekday": 3,
-"trips": 1700
+"trips": 1602
 },
 {
 "mode": "bus_rkn",
 "weekday": 4,
-"trips": 1634
+"trips": 1592
 },
 {
 "mode": "bus_rkn",
 "weekday": 5,
-"trips": 1932
+"trips": 1813
 },
 {
 "mode": "bus_rkn",
 "weekday": 6,
-"trips": 1745
+"trips": 1859
 },
 {
 "mode": "bus_rpn",
 "weekday": 0,
-"trips": 46804
+"trips": 46445
 },
 {
 "mode": "bus_rpn",
 "weekday": 1,
-"trips": 47776
+"trips": 47688
 },
 {
 "mode": "bus_rpn",
 "weekday": 2,
-"trips": 48341
+"trips": 48436
 },
 {
 "mode": "bus_rpn",
 "weekday": 3,
-"trips": 48836
+"trips": 48871
 },
 {
 "mode": "bus_rpn",
 "weekday": 4,
-"trips": 48261
+"trips": 48302
 },
 {
 "mode": "bus_rpn",
 "weekday": 5,
-"trips": 50850
+"trips": 50817
 },
 {
 "mode": "bus_rpn",
 "weekday": 6,
-"trips": 45284
+"trips": 45171
 },
 {
 "mode": "rail_ets",
 "weekday": 0,
-"trips": 19430
+"trips": 20217
 },
 {
 "mode": "rail_ets",
-"weekday": 1,
-"trips": 15890
-},
-{
-"mode": "rail_ets",
-"weekday": 2,
-"trips": 13972
-},
-{
-"mode": "rail_ets",
-"weekday": 3,
-"trips": 14061
-},
-{
-"mode": "rail_ets",
-"weekday": 4,
-"trips": 15642
-},
-{
-"mode": "rail_ets",
-"weekday": 5,
-"trips": 19129
-},
-{
-"mode": "rail_ets",
-"weekday": 6,
-"trips": 18410
-},
-{
-"mode": "rail_intercity",
-"weekday": 0,
-"trips": 3701
-},
-{
-"mode": "rail_intercity",
-"weekday": 1,
-"trips": 2467
-},
-{
-"mode": "rail_intercity",
-"weekday": 2,
-"trips": 2326
-},
-{
-"mode": "rail_intercity",
-"weekday": 3,
-"trips": 2442
-},
-{
-"mode": "rail_intercity",
-"weekday": 4,
-"trips": 3166
-},
-{
-"mode": "rail_intercity",
-"weekday": 5,
-"trips": 3782
-},
-{
-"mode": "rail_intercity",
-"weekday": 6,
-"trips": 4161
-},
-{
-"mode": "rail_komuter",
-"weekday": 0,
-"trips": 17014
-},
-{
-"mode": "rail_komuter",
-"weekday": 1,
-"trips": 26088
-},
-{
-"mode": "rail_komuter",
-"weekday": 2,
-"trips": 25908
-},
-{
-"mode": "rail_komuter",
-"weekday": 3,
-"trips": 26119
-},
-{
-"mode": "rail_komuter",
-"weekday": 4,
-"trips": 26264
-},
-{
-"mode": "rail_komuter",
-"weekday": 5,
-"trips": 27292
-},
-{
-"mode": "rail_komuter",
-"weekday": 6,
-"trips": 16797
-},
-{
-"mode": "rail_komuter_utara",
-"weekday": 0,
-"trips": 19627
-},
-{
-"mode": "rail_komuter_utara",
 "weekday": 1,
 "trips": 16562
 },
 {
+"mode": "rail_ets",
+"weekday": 2,
+"trips": 14428
+},
+{
+"mode": "rail_ets",
+"weekday": 3,
+"trips": 14526
+},
+{
+"mode": "rail_ets",
+"weekday": 4,
+"trips": 16115
+},
+{
+"mode": "rail_ets",
+"weekday": 5,
+"trips": 19751
+},
+{
+"mode": "rail_ets",
+"weekday": 6,
+"trips": 19014
+},
+{
+"mode": "rail_intercity",
+"weekday": 0,
+"trips": 3585
+},
+{
+"mode": "rail_intercity",
+"weekday": 1,
+"trips": 2454
+},
+{
+"mode": "rail_intercity",
+"weekday": 2,
+"trips": 2287
+},
+{
+"mode": "rail_intercity",
+"weekday": 3,
+"trips": 2397
+},
+{
+"mode": "rail_intercity",
+"weekday": 4,
+"trips": 3098
+},
+{
+"mode": "rail_intercity",
+"weekday": 5,
+"trips": 3677
+},
+{
+"mode": "rail_intercity",
+"weekday": 6,
+"trips": 4038
+},
+{
+"mode": "rail_komuter",
+"weekday": 0,
+"trips": 16416
+},
+{
+"mode": "rail_komuter",
+"weekday": 1,
+"trips": 25329
+},
+{
+"mode": "rail_komuter",
+"weekday": 2,
+"trips": 25480
+},
+{
+"mode": "rail_komuter",
+"weekday": 3,
+"trips": 25628
+},
+{
+"mode": "rail_komuter",
+"weekday": 4,
+"trips": 25718
+},
+{
+"mode": "rail_komuter",
+"weekday": 5,
+"trips": 26591
+},
+{
+"mode": "rail_komuter",
+"weekday": 6,
+"trips": 16245
+},
+{
+"mode": "rail_komuter_utara",
+"weekday": 0,
+"trips": 19758
+},
+{
+"mode": "rail_komuter_utara",
+"weekday": 1,
+"trips": 16866
+},
+{
 "mode": "rail_komuter_utara",
 "weekday": 2,
-"trips": 14747
+"trips": 14961
 },
 {
 "mode": "rail_komuter_utara",
 "weekday": 3,
-"trips": 14717
+"trips": 14869
 },
 {
 "mode": "rail_komuter_utara",
 "weekday": 4,
-"trips": 17331
+"trips": 17486
 },
 {
 "mode": "rail_komuter_utara",
 "weekday": 5,
-"trips": 20173
+"trips": 20297
 },
 {
 "mode": "rail_komuter_utara",
 "weekday": 6,
-"trips": 17937
+"trips": 18085
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 0,
-"trips": 139688
+"trips": 141109
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 1,
-"trips": 214406
+"trips": 213297
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 2,
-"trips": 219376
+"trips": 219408
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 3,
-"trips": 221623
+"trips": 223099
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 4,
-"trips": 220755
+"trips": 222959
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 5,
-"trips": 222135
+"trips": 223337
 },
 {
 "mode": "rail_lrt_ampang",
 "weekday": 6,
-"trips": 163674
+"trips": 164611
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 0,
-"trips": 146733
+"trips": 148011
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 1,
-"trips": 270415
+"trips": 267639
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 2,
-"trips": 284055
+"trips": 283321
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 3,
-"trips": 288777
+"trips": 288333
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 4,
-"trips": 285827
+"trips": 285398
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 5,
-"trips": 279516
+"trips": 279394
 },
 {
 "mode": "rail_lrt_kj",
 "weekday": 6,
-"trips": 169068
+"trips": 170041
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 0,
-"trips": 43017
+"trips": 38540
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 1,
-"trips": 39749
+"trips": 38403
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 2,
-"trips": 40238
+"trips": 39486
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 3,
-"trips": 41883
+"trips": 41116
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 4,
-"trips": 42059
+"trips": 41172
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 5,
-"trips": 42937
+"trips": 41779
 },
 {
 "mode": "rail_lrt_shah_alam",
 "weekday": 6,
-"trips": 41285
+"trips": 38451
 },
 {
 "mode": "rail_monorail",
 "weekday": 0,
-"trips": 48234
+"trips": 48584
 },
 {
 "mode": "rail_monorail",
 "weekday": 1,
-"trips": 57815
+"trips": 57752
 },
 {
 "mode": "rail_monorail",
 "weekday": 2,
-"trips": 58650
+"trips": 58744
 },
 {
 "mode": "rail_monorail",
 "weekday": 3,
-"trips": 59737
+"trips": 60000
 },
 {
 "mode": "rail_monorail",
 "weekday": 4,
-"trips": 59894
+"trips": 60227
 },
 {
 "mode": "rail_monorail",
 "weekday": 5,
-"trips": 62811
+"trips": 62994
 },
 {
 "mode": "rail_monorail",
 "weekday": 6,
-"trips": 54633
+"trips": 54830
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 0,
-"trips": 185602
+"trips": 188498
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 1,
-"trips": 277848
+"trips": 278044
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 2,
-"trips": 288772
+"trips": 289817
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 3,
-"trips": 295170
+"trips": 296551
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 4,
-"trips": 293575
+"trips": 295209
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 5,
-"trips": 292015
+"trips": 293666
 },
 {
 "mode": "rail_mrt_kajang",
 "weekday": 6,
-"trips": 213480
+"trips": 215301
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 0,
-"trips": 100664
+"trips": 102095
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 1,
-"trips": 179951
+"trips": 179555
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 2,
-"trips": 185226
+"trips": 185775
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 3,
-"trips": 187246
+"trips": 188261
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 4,
-"trips": 186128
+"trips": 187276
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 5,
-"trips": 181637
+"trips": 182671
 },
 {
 "mode": "rail_mrt_pjy",
 "weekday": 6,
-"trips": 116467
+"trips": 117397
 },
 {
 "mode": "rail_tebrau",
 "weekday": 0,
-"trips": 7336
+"trips": 7362
 },
 {
 "mode": "rail_tebrau",
 "weekday": 1,
-"trips": 8532
+"trips": 8534
 },
 {
 "mode": "rail_tebrau",
 "weekday": 2,
-"trips": 8644
+"trips": 8670
 },
 {
 "mode": "rail_tebrau",
 "weekday": 3,
-"trips": 8737
+"trips": 8777
 },
 {
 "mode": "rail_tebrau",
 "weekday": 4,
-"trips": 8723
+"trips": 8759
 },
 {
 "mode": "rail_tebrau",
@@ -487,6 +487,6 @@
 {
 "mode": "rail_tebrau",
 "weekday": 6,
-"trips": 8630
+"trips": 8642
 }
 ]

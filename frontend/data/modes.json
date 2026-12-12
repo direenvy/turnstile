@@ -9,10 +9,10 @@
 "note": "",
 "first_date": "2019-01-01",
 "first_revenue_date": "2019-01-01",
-"last_date": "2026-10-31",
-"last_28d_avg": 247456,
-"prior_year_28d_avg": 243623,
-"yoy": 0.0157
+"last_date": "2026-11-30",
+"last_28d_avg": 249675,
+"prior_year_28d_avg": 254517,
+"yoy": -0.019
 },
 {
 "key": "rail_lrt_ampang",
@@ -24,10 +24,10 @@
 "note": "",
 "first_date": "2019-01-01",
 "first_revenue_date": "2019-01-01",
-"last_date": "2026-10-31",
-"last_28d_avg": 201869,
-"prior_year_28d_avg": 197202,
-"yoy": 0.0237
+"last_date": "2026-11-30",
+"last_28d_avg": 211444,
+"prior_year_28d_avg": 200932,
+"yoy": 0.0523
 },
 {
 "key": "rail_mrt_kajang",
@@ -39,10 +39,10 @@
 "note": "",
 "first_date": "2019-01-01",
 "first_revenue_date": "2019-01-01",
-"last_date": "2026-10-31",
-"last_28d_avg": 270075,
-"prior_year_28d_avg": 254335,
-"yoy": 0.0619
+"last_date": "2026-11-30",
+"last_28d_avg": 282815,
+"prior_year_28d_avg": 264832,
+"yoy": 0.0679
 },
 {
 "key": "rail_mrt_pjy",
@@ -54,10 +54,10 @@
 "note": "",
 "first_date": "2022-06-16",
 "first_revenue_date": "2022-06-16",
-"last_date": "2026-10-31",
-"last_28d_avg": 170551,
-"prior_year_28d_avg": 149619,
-"yoy": 0.1399
+"last_date": "2026-11-30",
+"last_28d_avg": 172336,
+"prior_year_28d_avg": 162655,
+"yoy": 0.0595
 },
 {
 "key": "rail_monorail",
@@ -69,10 +69,10 @@
 "note": "",
 "first_date": "2019-01-01",
 "first_revenue_date": "2019-01-01",
-"last_date": "2026-10-31",
-"last_28d_avg": 56965,
-"prior_year_28d_avg": 59311,
-"yoy": -0.0396
+"last_date": "2026-11-30",
+"last_28d_avg": 60619,
+"prior_year_28d_avg": 58180,
+"yoy": 0.0419
 },
 {
 "key": "rail_lrt_shah_alam",
@@ -84,8 +84,8 @@
 "note": "Opened in stages; the feed carries zeros before the first revenue day.",
 "first_date": "2026-04-01",
 "first_revenue_date": "2026-06-29",
-"last_date": "2026-10-31",
-"last_28d_avg": 32162,
+"last_date": "2026-11-30",
+"last_28d_avg": 32839,
 "prior_year_28d_avg": null,
 "yoy": null
 },
@@ -99,10 +99,10 @@
 "note": "",
 "first_date": "2023-09-10",
 "first_revenue_date": "2023-09-10",
-"last_date": "2026-10-31",
-"last_28d_avg": 19703,
-"prior_year_28d_avg": 27348,
-"yoy": -0.2796
+"last_date": "2026-11-30",
+"last_28d_avg": 20153,
+"prior_year_28d_avg": 27218,
+"yoy": -0.2596
 },
 {
 "key": "rail_komuter_utara",
@@ -114,10 +114,10 @@
 "note": "",
 "first_date": "2020-10-15",
 "first_revenue_date": "2020-10-15",
-"last_date": "2026-10-31",
-"last_28d_avg": 18076,
-"prior_year_28d_avg": 17681,
-"yoy": 0.0224
+"last_date": "2026-11-30",
+"last_28d_avg": 18735,
+"prior_year_28d_avg": 16554,
+"yoy": 0.1318
 },
 {
 "key": "rail_ets",
@@ -129,10 +129,10 @@
 "note": "",
 "first_date": "2020-10-15",
 "first_revenue_date": "2020-10-15",
-"last_date": "2026-10-31",
-"last_28d_avg": 17015,
-"prior_year_28d_avg": 11691,
-"yoy": 0.4553
+"last_date": "2026-11-30",
+"last_28d_avg": 18490,
+"prior_year_28d_avg": 11383,
+"yoy": 0.6244
 },
 {
 "key": "rail_intercity",
@@ -144,10 +144,10 @@
 "note": "",
 "first_date": "2020-10-15",
 "first_revenue_date": "2020-10-15",
-"last_date": "2026-10-31",
-"last_28d_avg": 2688,
-"prior_year_28d_avg": 4444,
-"yoy": -0.3951
+"last_date": "2026-11-30",
+"last_28d_avg": 2880,
+"prior_year_28d_avg": 3755,
+"yoy": -0.2331
 },
 {
 "key": "rail_tebrau",
@@ -159,10 +159,10 @@
 "note": "",
 "first_date": "2022-06-19",
 "first_revenue_date": "2022-06-19",
-"last_date": "2026-10-31",
-"last_28d_avg": 8370,
-"prior_year_28d_avg": 8315,
-"yoy": 0.0066
+"last_date": "2026-11-30",
+"last_28d_avg": 8648,
+"prior_year_28d_avg": 8381,
+"yoy": 0.0319
 },
 {
 "key": "bus_rkl",
@@ -174,10 +174,10 @@
 "note": "",
 "first_date": "2022-01-01",
 "first_revenue_date": "2022-01-01",
-"last_date": "2026-10-31",
-"last_28d_avg": 221763,
-"prior_year_28d_avg": 211869,
-"yoy": 0.0467
+"last_date": "2026-11-30",
+"last_28d_avg": 213079,
+"prior_year_28d_avg": 219390,
+"yoy": -0.0288
 },
 {
 "key": "bus_rpn",
@@ -189,10 +189,10 @@
 "note": "",
 "first_date": "2022-01-01",
 "first_revenue_date": "2022-01-01",
-"last_date": "2026-10-31",
-"last_28d_avg": 47952,
-"prior_year_28d_avg": 48319,
-"yoy": -0.0076
+"last_date": "2026-11-30",
+"last_28d_avg": 47058,
+"prior_year_28d_avg": 47611,
+"yoy": -0.0116
 },
 {
 "key": "bus_rkn",
@@ -204,9 +204,9 @@
 "note": "Service ended 14 December 2025; replaced by a Sanwa Tours stage-bus service under SBST. The feed reports 0 from 15 December.",
 "first_date": "2022-01-01",
 "first_revenue_date": "2022-01-01",
-"last_date": "2026-10-31",
+"last_date": "2026-11-30",
 "last_28d_avg": 0,
-"prior_year_28d_avg": 2151,
+"prior_year_28d_avg": 1789,
 "yoy": null
 }
 ]

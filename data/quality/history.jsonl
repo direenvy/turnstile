@@ -86,3 +86,4 @@
 {"run_at": "2026-12-09T14:15:25+00:00", "today": "2026-12-09", "snapshot": "5f16f08fa85e", "status": "info", "counts": {"error": 0, "warn": 0, "info": 2, "ok": 9}, "flags": []}
 {"run_at": "2026-12-10T16:21:20+00:00", "today": "2026-12-10", "snapshot": "5f16f08fa85e", "status": "info", "counts": {"error": 0, "warn": 0, "info": 2, "ok": 9}, "flags": []}
 {"run_at": "2026-12-11T17:37:53+00:00", "today": "2026-12-11", "snapshot": "5f16f08fa85e", "status": "info", "counts": {"error": 0, "warn": 0, "info": 2, "ok": 9}, "flags": []}
+{"run_at": "2026-12-12T16:29:29+00:00", "today": "2026-12-12", "snapshot": "e3dae95ba534", "status": "warn", "counts": {"error": 0, "warn": 1, "info": 2, "ok": 8}, "flags": ["outliers"]}

@@ -5476,5 +5476,89 @@
 "mode": "rail_tebrau",
 "system": "rail",
 "trips": 261401
+},
+{
+"month": "2026-11",
+"mode": "bus_rkl",
+"system": "bus",
+"trips": 6397905
+},
+{
+"month": "2026-11",
+"mode": "bus_rkn",
+"system": "bus",
+"trips": 0
+},
+{
+"month": "2026-11",
+"mode": "bus_rpn",
+"system": "bus",
+"trips": 1410158
+},
+{
+"month": "2026-11",
+"mode": "rail_ets",
+"system": "rail",
+"trips": 554563
+},
+{
+"month": "2026-11",
+"mode": "rail_intercity",
+"system": "rail",
+"trips": 86082
+},
+{
+"month": "2026-11",
+"mode": "rail_komuter",
+"system": "rail",
+"trips": 597805
+},
+{
+"month": "2026-11",
+"mode": "rail_komuter_utara",
+"system": "rail",
+"trips": 561370
+},
+{
+"month": "2026-11",
+"mode": "rail_lrt_ampang",
+"system": "rail",
+"trips": 6297343
+},
+{
+"month": "2026-11",
+"mode": "rail_lrt_kj",
+"system": "rail",
+"trips": 7427609
+},
+{
+"month": "2026-11",
+"mode": "rail_lrt_shah_alam",
+"system": "rail",
+"trips": 977225
+},
+{
+"month": "2026-11",
+"mode": "rail_monorail",
+"system": "rail",
+"trips": 1805574
+},
+{
+"month": "2026-11",
+"mode": "rail_mrt_kajang",
+"system": "rail",
+"trips": 8425197
+},
+{
+"month": "2026-11",
+"mode": "rail_mrt_pjy",
+"system": "rail",
+"trips": 5126329
+},
+{
+"month": "2026-11",
+"mode": "rail_tebrau",
+"system": "rail",
+"trips": 257729
 }
 ]

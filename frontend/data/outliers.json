@@ -5966,5 +5966,13 @@
 "value": 5151,
 "baseline": 1834,
 "ratio": 2.809
+},
+{
+"date": "2026-11-09",
+"mode": "rail_intercity",
+"label": "KTM Intercity",
+"value": 5164,
+"baseline": 2040,
+"ratio": 2.531
 }
 ]

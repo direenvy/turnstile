@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-21T08:23:17+00:00",
-  "today": "2026-12-21",
+  "run_at": "2026-12-22T08:28:04+00:00",
+  "today": "2026-12-22",
   "sha256": "e3dae95ba534",
   "new_snapshot": false,
   "rows": 2891,
@@ -18,5 +18,5 @@
   "stage": "validate",
   "published": false,
   "message": "no new data; marts unchanged",
-  "seconds": 2.0
+  "seconds": 1.8
 }
